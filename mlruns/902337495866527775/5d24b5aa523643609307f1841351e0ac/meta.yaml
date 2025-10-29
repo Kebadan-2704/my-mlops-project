@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/Desktop/MLops/mlruns/902337495866527775/5d24b5aa523643609307f1841351e0ac/artifacts
+end_time: 1761367884285
+entry_point_name: ''
+experiment_id: '902337495866527775'
+lifecycle_stage: active
+run_id: 5d24b5aa523643609307f1841351e0ac
+run_name: agreeable-shrike-571
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761367864095
+status: 3
+tags: []
+user_id: welcome

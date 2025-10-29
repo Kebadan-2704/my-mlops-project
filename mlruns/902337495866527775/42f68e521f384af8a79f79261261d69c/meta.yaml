@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/Desktop/MLops/mlruns/902337495866527775/42f68e521f384af8a79f79261261d69c/artifacts
+end_time: 1761376812358
+entry_point_name: ''
+experiment_id: '902337495866527775'
+lifecycle_stage: active
+run_id: 42f68e521f384af8a79f79261261d69c
+run_name: charming-foal-957
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761376762790
+status: 3
+tags: []
+user_id: welcome

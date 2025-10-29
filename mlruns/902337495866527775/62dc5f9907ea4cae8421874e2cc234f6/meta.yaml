@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/Desktop/MLops/mlruns/902337495866527775/62dc5f9907ea4cae8421874e2cc234f6/artifacts
+end_time: 1761366417559
+entry_point_name: ''
+experiment_id: '902337495866527775'
+lifecycle_stage: active
+run_id: 62dc5f9907ea4cae8421874e2cc234f6
+run_name: dashing-trout-340
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761366409156
+status: 3
+tags: []
+user_id: welcome

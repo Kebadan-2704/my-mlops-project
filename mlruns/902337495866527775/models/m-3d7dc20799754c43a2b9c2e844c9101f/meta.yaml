@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/welcome/Desktop/MLops/mlruns/902337495866527775/models/m-3d7dc20799754c43a2b9c2e844c9101f/artifacts
+creation_timestamp: 1761369444298
+experiment_id: '902337495866527775'
+last_updated_timestamp: 1761369452433
+model_id: m-3d7dc20799754c43a2b9c2e844c9101f
+model_type: null
+name: career_model
+source_run_id: c33c5a9963104e3a9ba9c06e400c7652
+status: 2
+status_message: null

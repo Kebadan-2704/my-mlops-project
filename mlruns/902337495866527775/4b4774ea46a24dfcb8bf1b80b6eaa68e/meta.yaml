@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/Desktop/MLops/mlruns/902337495866527775/4b4774ea46a24dfcb8bf1b80b6eaa68e/artifacts
+end_time: 1760949892492
+entry_point_name: ''
+experiment_id: '902337495866527775'
+lifecycle_stage: active
+run_id: 4b4774ea46a24dfcb8bf1b80b6eaa68e
+run_name: classy-turtle-373
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760949884990
+status: 3
+tags: []
+user_id: welcome

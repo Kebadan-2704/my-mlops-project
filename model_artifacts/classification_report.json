@@ -1,0 +1,45 @@
+{
+  "Data Science": {
+    "precision": 0.9475982532751092,
+    "recall": 0.9475982532751092,
+    "f1-score": 0.9475982532751092,
+    "support": 458.0
+  },
+  "Management": {
+    "precision": 0.9551886792452831,
+    "recall": 0.9484777517564403,
+    "f1-score": 0.9518213866039953,
+    "support": 427.0
+  },
+  "Marketing": {
+    "precision": 0.9421768707482994,
+    "recall": 0.920265780730897,
+    "f1-score": 0.9310924369747899,
+    "support": 301.0
+  },
+  "Software Engineering": {
+    "precision": 0.9505376344086022,
+    "recall": 0.9757174392935982,
+    "f1-score": 0.9629629629629629,
+    "support": 453.0
+  },
+  "UI/UX Design": {
+    "precision": 0.9526462395543176,
+    "recall": 0.9473684210526315,
+    "f1-score": 0.95,
+    "support": 361.0
+  },
+  "accuracy": 0.95,
+  "macro avg": {
+    "precision": 0.9496295354463223,
+    "recall": 0.9478855292217354,
+    "f1-score": 0.9486950079633715,
+    "support": 2000.0
+  },
+  "weighted avg": {
+    "precision": 0.9499798224995896,
+    "recall": 0.95,
+    "f1-score": 0.9499293889157701,
+    "support": 2000.0
+  }
+}

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/welcome/Desktop/MLops/mlruns/902337495866527775/3067edc9c9da42d58facc72438186ed3/artifacts
+end_time: 1761366286334
+entry_point_name: ''
+experiment_id: '902337495866527775'
+lifecycle_stage: active
+run_id: 3067edc9c9da42d58facc72438186ed3
+run_name: mysterious-rat-307
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761366265964
+status: 3
+tags: []
+user_id: welcome
