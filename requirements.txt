@@ -8,3 +8,7 @@ pydantic
 gunicorn
 pytest
 requests
+# Add the new libraries here
+xgboost
+pdfplumber
+httpx
